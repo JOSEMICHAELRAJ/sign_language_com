@@ -162,7 +162,7 @@ def main() -> None:
     model = build_model()
     model.summary()
 
-    checkpoint_path = out_dir / "best_model.keras"
+    checkpoint_path = str(out_dir / "best_model.keras")
     cbs = [
         callbacks.ModelCheckpoint(
             filepath=checkpoint_path,
@@ -197,7 +197,7 @@ def main() -> None:
     )
 
     final_model_path = out_dir / "sign_language_cnn.keras"
-    model.save(final_model_path)
+    model.save(str(final_model_path))
     print(f"Saved final model to: {final_model_path}")
 
     curve_path = out_dir / "training_curves.png"

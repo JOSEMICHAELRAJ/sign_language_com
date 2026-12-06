@@ -1,6 +1,9 @@
-tensorflow
-numpy
+# Pinned to match the saved model (artifacts/*.keras were saved with Keras 2.15)
+# and the emergency_alert_system venv. TF 2.15 supports Python 3.9-3.11.
+tensorflow-cpu==2.15.1
+numpy>=1.23.0,<2.0.0
 pandas
 scikit-learn
 matplotlib
-opencv-python
+opencv-python==4.9.0.80
+mediapipe==0.10.21       # hand landmarks for collect_landmarks.py
